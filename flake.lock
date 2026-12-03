@@ -3312,6 +3312,7 @@
         "pre-commit-hooks-nix": "pre-commit-hooks-nix",
         "qbittorrent-password": "qbittorrent-password",
         "rpc-bridge": "rpc-bridge",
+        "tether": "tether",
         "ucodenix": "ucodenix",
         "vscode-server": "vscode-server"
       }
@@ -3560,6 +3561,26 @@
       "original": {
         "owner": "nix-systems",
         "repo": "default",
+        "type": "github"
+      }
+    },
+    "tether": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs-unstable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796267397,
+        "narHash": "sha256-YwqklSWK54OFKb9SXsNVZKNBmo6mVtK/SGEZIR/bsqM=",
+        "owner": "zackb",
+        "repo": "tether",
+        "rev": "434292aca88c27fbbde9b1558aea8ec676fdfd27",
+        "type": "github"
+      },
+      "original": {
+        "owner": "zackb",
+        "repo": "tether",
         "type": "github"
       }
     },

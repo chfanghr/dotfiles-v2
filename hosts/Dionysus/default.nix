@@ -20,6 +20,7 @@
     inputs.agenix.nixosModules.default
     inputs.disko.nixosModules.default
     inputs.nixpkgs-xr.nixosModules.nixpkgs-xr
+    inputs.tether.nixosModules.default
   ];
 
   networking.hostName = "Dionysus";
@@ -95,6 +96,16 @@
       enable = true;
       openFirewall = true;
     };
+  };
+
+  programs.tether = {
+    enable = true;
+    wifi = {
+      enable = true;
+      openFirewall = true;
+    };
+    bluetooth.enable = true;
+    extensions = ["chromium"];
   };
 
   environment.systemPackages = [
