@@ -42,7 +42,7 @@ in {
 
   home-manager.users.fanghr.home.packages = [
     pkgs.boxflat
-    pkgs.wayvr
+    # pkgs.wayvr
     pkgs.android-tools
     wivrnRun
     # config.dotfiles.shared.nixpkgs-unstable.pkgs.protonup-rs
