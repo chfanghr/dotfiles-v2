@@ -79,7 +79,7 @@ in {
   };
 
   jovian.decky-loader = {
-    enable = true;
+    enable = false;
     user = "fanghr";
     stateDir = "/home/fanghr/.local/share/decky";
     extraPackages = with pkgs; [
