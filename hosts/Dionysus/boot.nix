@@ -78,6 +78,6 @@ in {
     pkgs.sbctl
   ];
 
-  boot.kernelPackages = config.dotfiles.shared.nixpkgs-unstable.pkgs.linuxPackages_zen;
+  boot.kernelPackages = config.dotfiles.shared.nixpkgs-unstable.pkgs.linuxPackages;
   hardware.nvidia.package = config.boot.kernelPackages.nvidiaPackages.latest;
 }
