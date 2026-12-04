@@ -57,10 +57,10 @@
           "XF86MonBrightnessDown" = "spawn noctalia msg brightness-down";
 
           "Mod+F" = "window-toggle-fullscreen";
-          "Mod+WheelScrollDown" = "workspace-next";
-          "Mod+WheelScrollUp" = "workspace-previous";
-          "Mod+WheelScrollLeft" = "window-focus-left";
-          "Mod+WheelScrollRight" = "window-focus-right";
+          "Mod+WheelDown" = "workspace-next";
+          "Mod+WheelUp" = "workspace-previous";
+          "Mod+WheelLeft" = "window-focus-left";
+          "Mod+WheelRight" = "window-focus-right";
           "Mod+Shift+Right" = "window-move-to-output-right";
           "Mod+Shift+Left" = "window-move-to-output-left";
           "Mod+Alt+Right" = "column-move-right";
