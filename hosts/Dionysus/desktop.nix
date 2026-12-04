@@ -49,6 +49,10 @@
           hdr = "auto";
         };
         keybinds = {
+          "Mod+Q" = "window-close";
+          "Mod+Left" = "window-focus-left";
+          "Mod+Right" = "window-focus-right";
+
           "Mod+Space" = "spawn noctalia msg panel-toggle launcher";
           "Mod+S" = "spawn noctalia msg panel-toggle control-center";
           "Mod+Comma" = "spawn noctalia msg settings-toggle";
