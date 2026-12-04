@@ -114,7 +114,7 @@
     programs.noctalia.settings = {
       theme.templates.builtin_ids =
         lib.mkAfter ["umbriel" "luciole"];
-      dock.pinned = lib.mkAfter ["dev.noctalia.luciole"];
+      dock.pinned = ["org.wezfurlong.wezterm" "chromium-browser" "dev.noctalia.luciole"];
     };
     wayland.windowManager.niri.settings = {
       environment = {
@@ -188,7 +188,6 @@
     };
 
     home.packages = [
-      pkgs.gcr_4
       pkgs.handbrake
       pkgs.yacreader
       pkgs.thunderbird
