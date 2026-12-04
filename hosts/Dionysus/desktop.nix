@@ -111,7 +111,7 @@
     };
 
     programs.noctalia.settings.theme.templates.builtin_ids =
-      lib.mkAfter ["luciole"];
+      lib.mkAfter ["umbriel" "luciole"];
 
     wayland.windowManager.niri.settings = {
       environment = {
