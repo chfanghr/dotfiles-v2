@@ -40,17 +40,29 @@ in {
     ];
   };
 
-  home-manager.users.fanghr.home.packages = [
-    pkgs.boxflat
-    # pkgs.wayvr
-    pkgs.android-tools
-    wivrnRun
-    # config.dotfiles.shared.nixpkgs-unstable.pkgs.protonup-rs
-  ];
+  home-manager.users.fanghr = {
+    home.packages = [
+      pkgs.boxflat
+      # pkgs.wayvr
+      pkgs.android-tools
+      wivrnRun
+      # config.dotfiles.shared.nixpkgs-unstable.pkgs.protonup-rs
+    ];
+
+    programs.umbriel.settings.environment = {
+      WAYLANDDRV_PRIMARY_MONITOR = "DP-4";
+      PROTON_ENABLE_HDR = "1";
+      PROTON_ENABLE_WAYLAND = "1";
+    };
+  };
 
   boot.kernelModules = ["uinput"];
 
-  users.users.fanghr.extraGroups = ["input" "plugdev" "adbusers"];
+  users.users.fanghr.extraGroups = [
+    "input"
+    "plugdev"
+    "adbusers"
+  ];
 
   services = {
     udev.packages = [pkgs.boxflat];
@@ -77,8 +89,7 @@ in {
   disko.devices.zpool = {
     ${pools.fast}.datasets = mkGameDataset steamDataset pools.fast;
     ${pools.slow}.datasets =
-      (mkGameDataset steamDataset pools.slow)
-      // (mkGameDataset epicDataset pools.slow);
+      (mkGameDataset steamDataset pools.slow) // (mkGameDataset epicDataset pools.slow);
   };
 
   systemd.tmpfiles.settings."10-gaming-dataset-mountpoints" = {
