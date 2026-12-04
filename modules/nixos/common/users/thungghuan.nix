@@ -14,7 +14,7 @@ in {
     users.users.thungghuan = let
       authorizedKeysGH = pkgs.fetchurl {
         url = "https://github.com/thungghuan.keys";
-        hash = "sha256-Fff/rKmuHM/7Ts3SULLos/uEpgU879obhbp42bbSbNc=";
+        hash = "sha256-4Evo+Se3iga84WKWid/78TuyMkYphgl51G7IsFbqdDo=";
       };
     in {
       openssh.authorizedKeys.keyFiles = [authorizedKeysGH];
