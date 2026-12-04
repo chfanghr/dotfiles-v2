@@ -56,7 +56,7 @@
           "Mod+Space" = "spawn noctalia msg panel-toggle launcher";
           "Mod+S" = "spawn noctalia msg panel-toggle control-center";
           "Mod+Comma" = "spawn noctalia msg settings-toggle";
-          "Alt+Tab" = "spawn noctalia msg window-switcher";
+          "Mod+Tab" = "spawn noctalia msg window-switcher";
           "Super+Control+Q" = "spawn noctalia msg session lock";
 
           "XF86AudioRaiseVolume" = "spawn noctalia msg volume-up";
