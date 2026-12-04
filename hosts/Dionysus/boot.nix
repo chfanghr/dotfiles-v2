@@ -65,10 +65,7 @@ in {
         enable = true;
         # TODO: enable ssh unlock
       };
-      systemd = {
-        enable = true;
-        network.enable = true;
-      };
+      systemd.network.enable = true;
     };
   };
 

@@ -245,8 +245,6 @@ in {
         "${rootPool}/enc"
         "${slowPool}/enc"
       ];
-
-      forceImportRoot = true;
     };
 
     services = {

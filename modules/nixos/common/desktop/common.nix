@@ -50,7 +50,7 @@ in
 
       libinput.enable = true;
 
-      desktopManager.plasma6.enable = true;
+      # desktopManager.plasma6.enable = true;
 
       gvfs.enable = true;
     };
@@ -78,8 +78,5 @@ in
       niri.enable = true;
     };
 
-    hardware.logitech.wireless = {
-      enable = true;
-      enableGraphical = true;
-    };
+    programs.solaar.enable = true;
   }

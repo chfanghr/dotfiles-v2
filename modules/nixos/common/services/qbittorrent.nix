@@ -97,7 +97,7 @@ in {
       wantedBy = ["multi-user.target"];
       serviceConfig = {
         ExecStart = ''
-          ${cfg.package}/bin/qbittorrent-nox ${lib.cli.toGNUCommandLineShell {optionValueSeparator = "=";} {
+          ${cfg.package}/bin/qbittorrent-nox ${lib.cli.toCommandLineShellGNU {} {
             profile = configDir;
             webui-port = cfg.port;
             confirm-legal-notice = cfg.confirmLegalNotice;

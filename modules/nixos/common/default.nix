@@ -1,4 +1,8 @@
-{inputs, ...}: {
+{
+  inputs,
+  lib,
+  ...
+}: {
   imports = [
     ./container
     ./desktop
@@ -22,6 +26,8 @@
   ];
 
   home-manager.extraSpecialArgs = {inherit inputs;};
+
+  boot.zfs.forceImportRoot = lib.mkDefault false;
 
   system.stateVersion = "24.05";
 }
