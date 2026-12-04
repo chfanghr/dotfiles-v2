@@ -59,8 +59,6 @@ in {
       };
 
       systemd = {
-        enable = true;
-
         network = let
           stage2 = config.systemd.network;
         in {

@@ -325,6 +325,7 @@ in {
       "${spool}/enc"
       "${fpool}/enc"
     ];
+    forceImportRoot = true;
     forceImportAll = true;
   };
 
