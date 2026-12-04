@@ -5,6 +5,7 @@
 }: {
   boot = {
     kernelPackages = pkgs.linuxPackages_latest;
+    kernelParams = ["microcode.amd_sha_check=off"];
 
     loader = {
       systemd-boot = {
