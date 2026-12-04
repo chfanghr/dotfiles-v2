@@ -72,7 +72,6 @@
       supportedFilesystems.zfs = true;
 
       systemd = {
-        enable = true;
         network = {
           enable = true;
           networks."40-enp33s0f0" = {
