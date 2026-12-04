@@ -45,7 +45,7 @@ in {
         statusline = {
           lualine = {
             enable = true;
-            theme = "tokyonight";
+            setupOpts.options.theme = "tokyonight";
           };
         };
 
