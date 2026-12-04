@@ -209,7 +209,7 @@
       openFirewall = true;
     };
 
-    desktopManager.gnome.enable = true;
+    # desktopManager.gnome.enable = true;
 
     tumbler.enable = true;
   };
