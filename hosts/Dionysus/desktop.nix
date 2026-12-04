@@ -244,4 +244,9 @@ in {
     };
     enablePlasmaBrowserIntegration = true;
   };
+
+  programs.appimage = {
+    enable = true;
+    binfmt = true;
+  };
 }
