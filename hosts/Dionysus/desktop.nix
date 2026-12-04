@@ -5,13 +5,14 @@
   ...
 }: {
   programs.umbriel.enable = true;
-  programs.luciole.enable = true;
 
   home-manager.users.fanghr = {
     imports = [
       inputs.umbriel.homeModules.default
       inputs.luciole.homeModules.default
     ];
+
+    programs.luciole.enable = true;
 
     programs.umbriel = {
       enable = true;
@@ -110,9 +111,11 @@
       };
     };
 
-    programs.noctalia.settings.theme.templates.builtin_ids =
-      lib.mkAfter ["umbriel" "luciole"];
-
+    programs.noctalia.settings = {
+      theme.templates.builtin_ids =
+        lib.mkAfter ["umbriel" "luciole"];
+      dock.pinned = lib.mkAfter ["dev.noctalia.luciole"];
+    };
     wayland.windowManager.niri.settings = {
       environment = {
         NIXOS_OZONE_WL = "1";
