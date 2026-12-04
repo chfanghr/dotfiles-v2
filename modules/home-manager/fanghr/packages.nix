@@ -42,6 +42,8 @@ lib.mkMerge [
   (
     lib.mkIf config.dotfiles.shared.props.purposes.graphical.desktop {
       home.packages = with pkgs; [
+        pkgs.firefoxpwa
+
         spotify
 
         signal-desktop
@@ -53,6 +55,16 @@ lib.mkMerge [
         zed-editor
 
         thunderbolt
+
+        nautilus
+        glib
+        gnome-calculator
+        gnome-calendar
+        gnome-weather
+        gnome-clocks
+        gnome-logs
+        gnome-font-viewer
+        gnome-system-monitor
       ];
       nixpkgs.config.allowUnfreePredicate = pkg:
         builtins.elem (lib.getName pkg) [

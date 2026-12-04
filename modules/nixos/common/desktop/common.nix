@@ -27,7 +27,7 @@ in
       };
     };
 
-    environment.systemPackages = [pkgs.firefoxpwa];
+    environment.systemPackages = [pkgs.gcr_4];
 
     qt.enable = true;
 
@@ -50,9 +50,9 @@ in
 
       libinput.enable = true;
 
-      # desktopManager.plasma6.enable = true;
-
       gvfs.enable = true;
+
+      gnome.gnome-keyring.enable = true;
     };
 
     programs = {

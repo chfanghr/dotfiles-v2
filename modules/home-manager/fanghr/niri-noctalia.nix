@@ -46,14 +46,15 @@ in
 
         dock = {
           enable = true;
-          pinned = ["org.wezfurlong.wezterm" "chromium-browser" "org.gnome.Nautilus"];
           reserve_space = false;
           smart_auto_hide = true;
         };
       };
     };
 
-    home.packages = [pkgs.qt6Packages.qt6ct];
+    home.packages = [
+      pkgs.qt6Packages.qt6ct
+    ];
 
     services.mpris-proxy.enable = true;
 
