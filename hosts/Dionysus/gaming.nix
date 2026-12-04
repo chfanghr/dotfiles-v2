@@ -46,7 +46,7 @@ in {
       # pkgs.wayvr
       pkgs.android-tools
       wivrnRun
-      # config.dotfiles.shared.nixpkgs-unstable.pkgs.protonup-rs
+      config.dotfiles.shared.nixpkgs-unstable.pkgs.protonup-rs
     ];
 
     programs.umbriel.settings.environment = {
