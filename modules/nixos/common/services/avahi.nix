@@ -11,19 +11,22 @@ lib.mkIf (config.dotfiles.shared.props.location.networking.lan.ipv4.prefixLength
   services.avahi = {
     enable = true;
     nssmdns4 = true;
-    publish = {
-      enable = true;
-      workstation = true;
-      hinfo = true;
-      domain = true;
-      addresses = true;
+    settings = {
+      publish = {
+        "disable-publishing" = false;
+        publish-workstation = true;
+        publish-hinfo = true;
+        publish-domain = true;
+        publish-addresses = true;
+      };
+      server = {
+        allow-interfaces = config.dotfiles.nixos.networking.lanInterfaces;
+        use-ipv6 = true;
+      };
     };
-    ipv6 = true;
     extraServiceFiles = {
       ssh = "${pkgs.avahi}/etc/avahi/services/ssh.service";
       sftp = "${pkgs.avahi}/etc/avahi/services/sftp-ssh.service";
     };
-
-    allowInterfaces = config.dotfiles.nixos.networking.lanInterfaces;
   };
 }
