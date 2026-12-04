@@ -73,7 +73,7 @@
     };
 
     home.packages = [
-      pkgs.gcr
+      pkgs.gcr_4
       pkgs.handbrake
       pkgs.yacreader
       pkgs.thunderbird
