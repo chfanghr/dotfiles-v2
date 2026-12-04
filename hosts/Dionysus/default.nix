@@ -21,6 +21,7 @@
     inputs.disko.nixosModules.default
     inputs.nixpkgs-xr.nixosModules.nixpkgs-xr
     inputs.tether.nixosModules.default
+    inputs.umbriel.nixosModules.default
   ];
 
   networking.hostName = "Dionysus";

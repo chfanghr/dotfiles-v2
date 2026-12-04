@@ -82,6 +82,7 @@
       url = "github:zackb/tether";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
+    umbriel.url = "github:noctalia-dev/umbriel/cachix";
   };
 
   outputs = inputs @ {flake-parts, ...}:
