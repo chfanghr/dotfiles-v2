@@ -16,7 +16,7 @@
     programs.umbriel = {
       enable = true;
       settings = {
-        general.autostart = ["noctalia"];
+        general.autostart = ["noctalia" "tether-gtk --tray"];
         environment.NIXOS_OZONE_WL = "1";
         layout.mode = "scrolling";
         appearance = {
@@ -119,6 +119,9 @@
       };
 
       _children = [
+        {
+          spawn-at-startup = "tether-gtk --tray";
+        }
         {
           output = {
             _args = ["DP-3"];
