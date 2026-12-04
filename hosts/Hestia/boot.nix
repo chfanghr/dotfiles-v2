@@ -44,8 +44,6 @@ in {
       };
 
       systemd = {
-        enable = true;
-
         network = {
           enable = true;
           networks."40-enp195s0" = {
