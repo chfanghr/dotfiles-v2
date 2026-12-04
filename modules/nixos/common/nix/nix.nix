@@ -97,7 +97,7 @@ in {
     (
       mkIf sharedProps.purposes.work {
         nix = {
-          package = pkgs.nixVersions.nix_2_31;
+          package = pkgs.nixVersions.nix_2_34;
 
           settings = {
             substituters = [
