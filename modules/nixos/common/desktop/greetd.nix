@@ -12,7 +12,7 @@ in
       enable = true;
       useTextGreeter = true;
       settings = {
-        default_session.command = "${pkgs.tuigreet}/bin/tuigreet --time --asterisks --user-menu";
+        default_session.command = lib.mkDefault "${pkgs.tuigreet}/bin/tuigreet --time --asterisks --user-menu";
       };
     };
 

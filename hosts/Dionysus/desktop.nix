@@ -3,8 +3,27 @@
   lib,
   inputs,
   ...
-}: {
+}: let
+  tuigreetConfigFile = (pkgs.formats.toml {}).generate "tuigreet.toml" {
+    display.show_time = true;
+    user_menu.enabled = true;
+    secret.mode = "characters";
+    outputs = [
+      {
+        connector = "DP-4";
+        primary = true;
+      }
+      {
+        connector = "DP-3";
+        enabled = false;
+      }
+    ];
+    session.default_session = "umbriel";
+  };
+in {
   programs.umbriel.enable = true;
+
+  services.greetd.settings.default_session.command = "${pkgs.tuigreet}/bin/tuigreet --config ${tuigreetConfigFile}";
 
   home-manager.users.fanghr = {
     imports = [
