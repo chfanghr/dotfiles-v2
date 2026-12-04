@@ -44,7 +44,6 @@
       };
 
       systemd = {
-        enable = true;
         network.enable = true;
         emergencyAccess = "$y$j9T$U7QyEy3Eof9kDEU.gngEK1$2aiuJWRMbBSrKuUf9vEFD7lQUzy3CqdNFxl9SnmNra1";
 
