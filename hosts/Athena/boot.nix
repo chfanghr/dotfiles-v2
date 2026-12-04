@@ -11,8 +11,6 @@
       ];
 
       systemd = {
-        enable = true;
-
         services.rollback = {
           description = "Rollback root filesystem to a pristine state";
           wantedBy = ["initrd.target"];
