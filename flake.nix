@@ -83,6 +83,7 @@
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     umbriel.url = "github:noctalia-dev/umbriel/cachix";
+    luciole.url = "github:noctalia-dev/luciole";
   };
 
   outputs = inputs @ {flake-parts, ...}:

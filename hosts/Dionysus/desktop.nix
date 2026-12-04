@@ -5,9 +5,13 @@
   ...
 }: {
   programs.umbriel.enable = true;
+  programs.luciole.enable = true;
 
   home-manager.users.fanghr = {
-    imports = [inputs.umbriel.homeModules.default];
+    imports = [
+      inputs.umbriel.homeModules.default
+      inputs.luciole.homeModules.default
+    ];
 
     programs.umbriel = {
       enable = true;
@@ -105,6 +109,9 @@
         ];
       };
     };
+
+    programs.noctalia.settings.theme.templates.builtin_ids =
+      lib.mkAfter ["luciole"];
 
     wayland.windowManager.niri.settings = {
       environment = {
