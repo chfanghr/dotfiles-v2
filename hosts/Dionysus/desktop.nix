@@ -212,6 +212,7 @@ in {
 
     programs.mpv = {
       enable = true;
+      config.hwdec = "auto";
       package = pkgs.mpv.override {
         mpv-unwrapped = pkgs.mpv-unwrapped.override {waylandSupport = true;};
       };
