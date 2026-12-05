@@ -177,7 +177,10 @@ in {
     };
 
     programs.noctalia.settings = {
-      shell.avatar_path = "/home/fanghr/.face";
+      shell.avatar_path = pkgs.fetchurl {
+        url = "https://avatars.githubusercontent.com/u/40087668?v=4&size=512";
+        sha256 = "14sw5c11m4bd894slfgxwkysxd3bmxrls94f1ngcm3404jd61iy2";
+      };
       location.auto_locate = true;
 
       bar.default = {
