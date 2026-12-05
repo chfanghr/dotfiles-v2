@@ -8,6 +8,10 @@
 - Disk layouts usually live beside the host as `disko.nix` or `disko-config.nix`.
 - AI Agents should commit their changes with their model name as the auther. The human involved should be the co-author, whose identity should be source with `git config --global --list`.  
 
+## Commit Messages
+- Use the format `<hostname>: <thing that you did>`.
+- Always write the hostname in lowercase.
+
 ## Common Commands
 - `nix develop` - enter the repo dev shell with deploy, disko, agenix, nixos-anywhere, and related tools.
 - `nix flake check` - run the flake checks.
