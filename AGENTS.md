@@ -11,6 +11,7 @@
 ## Commit Messages
 - Use the format `<hostname>: <thing that you did>`.
 - Always write the hostname in lowercase.
+- Do not commit changes without the human's explicit instruction.
 
 ## Common Commands
 - `nix develop` - enter the repo dev shell with deploy, disko, agenix, nixos-anywhere, and related tools.
