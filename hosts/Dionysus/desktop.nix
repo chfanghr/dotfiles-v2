@@ -210,6 +210,17 @@ in {
       ];
     };
 
+    programs.mpv = {
+      enable = true;
+      package = pkgs.mpv.override {
+        mpv-unwrapped = pkgs.mpv-unwrapped.override {waylandSupport = true;};
+      };
+      scripts = with pkgs.mpvScripts; [
+        mpris
+        uosc
+      ];
+    };
+
     home.packages = [
       pkgs.handbrake
       pkgs.yacreader
