@@ -47,7 +47,15 @@ lib.mkMerge [
         spotify
 
         signal-desktop
-        telegram-desktop
+        (pkgs.symlinkJoin {
+          name = "telegram-desktop";
+          paths = [pkgs.telegram-desktop];
+          nativeBuildInputs = [pkgs.makeWrapper];
+          postBuild = ''
+            wrapProgram $out/bin/Telegram \
+              --set-default QT_QPA_PLATFORM xcb
+          '';
+        })
         discord
 
         vlc
