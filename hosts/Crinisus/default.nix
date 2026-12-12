@@ -27,6 +27,13 @@
   services = {
     openssh.openFirewall = true;
     fail2ban.enable = true;
+    tailscale = {
+      openFirewall = true;
+      extraSetFlags = [
+        "--advertise-exit-node"
+      ];
+      useRoutingFeatures = mkForce "server";
+    };
   };
 
   networking = {
