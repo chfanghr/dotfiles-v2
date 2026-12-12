@@ -1,6 +1,7 @@
 {
   imports = [
     ./avahi.nix
+    ./generate-age-identity.nix
     ./mktxp.nix
     ./openssh.nix
     ./prometheus.nix
