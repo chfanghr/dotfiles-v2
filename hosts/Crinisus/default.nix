@@ -1,4 +1,10 @@
-{modulesPath, ...}: {
+{
+  modulesPath,
+  lib,
+  ...
+}: let
+  inherit (lib) mkForce;
+in {
   imports = [
     "${modulesPath}/virtualisation/linode-config.nix"
     ../../modules/nixos/common
@@ -34,6 +40,7 @@
       ];
       useRoutingFeatures = mkForce "server";
     };
+    smartd.enable = mkForce false;
   };
 
   networking = {
