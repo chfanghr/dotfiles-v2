@@ -11,6 +11,7 @@
 ## Commit Messages
 - Use the format `<hostname>: <thing that you did>`.
 - Always write the hostname in lowercase.
+- For repository-wide changes, omit the `<hostname>:` prefix.
 - Do not commit changes without the human's explicit instruction.
 
 ## Common Commands

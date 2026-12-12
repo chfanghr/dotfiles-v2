@@ -98,6 +98,7 @@
         ./dev-shells.nix
         ./hercules-ci.nix
         ./pre-commit.nix
+        ./tests.nix
       ];
     };
 }
