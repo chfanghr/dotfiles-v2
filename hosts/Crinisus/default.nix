@@ -23,4 +23,15 @@
     fanghr.hashedPassword = "$y$j9T$MN85T4L/wO.YpZwwEHoOT.$LeB2bLEyIvjhXdB6AGQKeXlWGuugIwRQwqy0OwIcfTA";
     root.hashedPassword = "$y$j9T$GAcD6WTbAhBDM35yNOJSV.$mCCsuY5E/8/2eBDBhssnuSjrWbpH2/wzieL9Gkl1Zy1";
   };
+
+  services = {
+    openssh.openFirewall = true;
+    fail2ban.enable = true;
+  };
+
+  networking = {
+    useNetworkd = true;
+    nftables.enable = true;
+    firewall.enable = true;
+  };
 }
