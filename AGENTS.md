@@ -19,6 +19,12 @@
 - `nixos-rebuild build .#<hostname>` - build a host configuration without switching it.
 - `deploy .#<host>` - deploy a host through deploy-rs. Use `-s` to skip unnecessary evaluation.
 
+## NixOS Tests
+- Put individual NixOS test definitions under `tests/`.
+- Use the top-level `tests.nix` as the flake-parts adapter that turns those definitions into `checks` outputs.
+- Import `tests.nix` from `flake.nix`, rather than wiring individual tests there.
+- NixOS VM tests are Linux-only; gate their flake-parts outputs so they are not evaluated on macOS.
+
 ## Formatting / Lint
 - `pre-commit run --all-files` - format and lint the repo with the configured hooks.
 - Pre-commit only enforces `alejandra` and `deadnix`.
