@@ -121,6 +121,10 @@
       hostname = "Thaumas";
       fqdn = "thaumas.snow-dace.ts.net";
     })
+    (mkNixosAndNode {
+      hostname = "Crinisus";
+      fqdn = "crinisus.snow-dace.ts.net";
+    })
   ];
 
   nixosConfigurations = listToAttrs (
