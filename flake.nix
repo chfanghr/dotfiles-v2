@@ -9,6 +9,10 @@
       url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    nix-darwin = {
+      url = "github:nix-darwin/nix-darwin/nix-darwin-26.11";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     vscode-server.url = "github:nix-community/nixos-vscode-server";
     my-nvim = {
       url = "github:chfanghr/nvim";
@@ -94,7 +98,8 @@
         "aarch64-darwin"
       ];
       imports = [
-        ./configurations.nix
+        ./nixos-configurations.nix
+        ./darwin-configurations.nix
         ./dev-shells.nix
         ./hercules-ci.nix
         ./pre-commit.nix

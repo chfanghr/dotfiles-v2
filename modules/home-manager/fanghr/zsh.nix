@@ -1,8 +1,12 @@
-{config, ...}: {
+{
+  config,
+  pkgs,
+  ...
+}: {
   programs = {
     zsh = {
       enable = true;
-      enableVteIntegration = true;
+      enableVteIntegration = pkgs.stdenv.hostPlatform.isLinux;
 
       prezto = {
         enable = true;
