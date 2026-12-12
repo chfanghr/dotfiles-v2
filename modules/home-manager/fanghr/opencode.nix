@@ -65,7 +65,6 @@ in {
           "pdf"
           # nhooey-nix-skills
           "nix-flakes"
-          "nix-flake-recursive-bump-input-versions"
           # ojii3-dotfiles
           "using-flake-parts"
           "missing-tools"
