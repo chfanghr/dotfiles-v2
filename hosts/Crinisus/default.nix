@@ -1,9 +1,13 @@
 {
   modulesPath,
   lib,
+  secrets,
+  config,
   ...
 }: let
   inherit (lib) mkForce;
+
+  tailscaleAuthKey = "tailscale-auth-key";
 in {
   imports = [
     "${modulesPath}/virtualisation/linode-config.nix"
@@ -39,6 +43,7 @@ in {
         "--advertise-exit-node"
       ];
       useRoutingFeatures = mkForce "server";
+      authKeyFile = config.age.secrets.${tailscaleAuthKey}.path;
     };
     smartd.enable = mkForce false;
   };
@@ -48,4 +53,6 @@ in {
     nftables.enable = true;
     firewall.enable = true;
   };
+
+  age.secrets.${tailscaleAuthKey}.file = "${secrets}/crinisus-tailscale-auth-key.pub.age";
 }
