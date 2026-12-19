@@ -28,7 +28,7 @@
     jovian.url = "github:Jovian-Experiments/Jovian-NixOS/development";
     disko.url = "github:nix-community/disko";
     nix-minecraft.url = "github:Infinidoge/nix-minecraft";
-    agenix.url = "github:ryantm/agenix";
+    agenix.url = "github:ryantm/agenix?ref=feature/post-quantum-age";
     hci-effects.url = "github:hercules-ci/hercules-ci-effects";
     hci-agent = {
       url = "github:hercules-ci/hercules-ci-agent";
