@@ -24,8 +24,8 @@ in {
   "dionysus-apollo-smb-credential.age" = mkSecret [master];
   "dionysus-nix-cache-key.age" = mkSecret [master];
   "github-runner-token-chfanghr-dotfiles-v2.age" = mkSecret [master];
-  "hestia-ap-password.age" = mkSecret [master];
-  "hestia-nix-cache-key.age" = mkSecret [master];
+  "hestia-ap-password.age" = mkSecret [master hestia];
+  "hestia-nix-cache-key.age" = mkSecret [master hestia];
   "minecraft.keytab.age" = mkSecret [master];
   "oizys-pap-password.age" = mkSecret [master];
   "oizys-sing-box-default-out.age" = mkSecret [master];
@@ -34,6 +34,6 @@ in {
   "thaumas-wireless-conf.age" = mkSecret [master];
   "vpn-gateway-experimental-proxy-out.age" = mkSecret [master];
   "yotsuba.key.age" = mkSecret [master];
-  "zrepl-hestia.snow-dace.ts.net.key.age" = mkSecret [master];
+  "zrepl-hestia.snow-dace.ts.net.key.age" = mkSecret [master hestia];
   "zrepl-persephone.snow-dace.ts.net.key.age" = mkSecret [master];
 }
