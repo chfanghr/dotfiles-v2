@@ -1,6 +1,4 @@
-let
-  master = ./master.pub;
-in {
+with import ./public-keys; {
   "anemoi-nix-cache-key.age".publicKeys = [master];
   "apollo-authelia-jwt-secret.age".publicKeys = [master];
   "apollo-authelia-oidc-issuer-private-key.age".publicKeys = [master];
