@@ -36,4 +36,5 @@ in {
   "yotsuba.key.age" = mkSecret [master];
   "zrepl-hestia.snow-dace.ts.net.key.age" = mkSecret [master hestia];
   "zrepl-persephone.snow-dace.ts.net.key.age" = mkSecret [master];
+  "crinisus-tailscale-auth-key.pub.age" = mkSecret [master crinisus];
 }
