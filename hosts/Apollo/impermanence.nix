@@ -47,10 +47,16 @@ in {
         "/etc/machine-id"
         "/etc/ssh/ssh_host_ed25519_key"
         "/etc/ssh/ssh_host_rsa_key"
+        "/etc/secrets/age-identity"
       ];
     };
 
-    age.identityPaths = ["/${mp}/etc/ssh/ssh_host_ed25519_key"];
+    age.identityPaths = [
+      "/${mp}/etc/ssh/ssh_host_ed25519_key"
+      "/${mp}/etc/secrets/age-identity"
+    ];
+
+    services.generate-age-identity.enable = false;
 
     fileSystems.${mp}.neededForBoot = true;
   };
