@@ -52,7 +52,6 @@ in {
     };
 
     age.identityPaths = [
-      "/${mp}/etc/ssh/ssh_host_ed25519_key"
       "/${mp}/etc/secrets/age-identity"
     ];
 

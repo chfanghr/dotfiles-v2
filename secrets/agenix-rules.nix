@@ -5,15 +5,15 @@ with import ./public-keys; let
   };
 in {
   "anemoi-nix-cache-key.age" = mkSecret [master];
-  "apollo-authelia-jwt-secret.age" = mkSecret [master];
-  "apollo-authelia-oidc-issuer-private-key.age" = mkSecret [master];
-  "apollo-authelia-session-secret.age" = mkSecret [master];
-  "apollo-authelia-storage-encryption-key.age" = mkSecret [master];
-  "apollo-grafana-authelia-oidc-hmac-secret.age" = mkSecret [master];
-  "apollo-grafana-oidc-secret-key.age" = mkSecret [master];
-  "apollo-grafana-secret-key.age" = mkSecret [master];
-  "apollo-postfix-sasl-passwd.age" = mkSecret [master];
-  "apollo-postfix-smtp-generic-maps.age" = mkSecret [master];
+  "apollo-authelia-jwt-secret.age" = mkSecret [master apollo];
+  "apollo-authelia-oidc-issuer-private-key.age" = mkSecret [master apollo];
+  "apollo-authelia-session-secret.age" = mkSecret [master apollo];
+  "apollo-authelia-storage-encryption-key.age" = mkSecret [master apollo];
+  "apollo-grafana-authelia-oidc-hmac-secret.age" = mkSecret [master apollo];
+  "apollo-grafana-oidc-secret-key.age" = mkSecret [master apollo];
+  "apollo-grafana-secret-key.age" = mkSecret [master apollo];
+  "apollo-postfix-sasl-passwd.age" = mkSecret [master apollo];
+  "apollo-postfix-smtp-generic-maps.age" = mkSecret [master apollo];
   "artemis-cifs-credential.age" = mkSecret [master];
   "athena-sing-box-default-out.age" = mkSecret [master];
   "demeter-default.keytab.age" = mkSecret [master];
